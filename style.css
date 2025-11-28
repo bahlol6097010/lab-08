@@ -1,0 +1,27 @@
+  body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .screenshot, .lazy-screenshot {
+            display: block;
+            width: 350px;
+            height: auto;
+            max-width: 600px;
+            margin: 40px auto; 
+            border-radius: 8px;
+            border: 2px solid #ccc;
+            min-height: 200px; 
+            transition: opacity 1s ease-in;
+        }
+
+        .lazy-screenshot {
+            opacity: 0;
+        }
